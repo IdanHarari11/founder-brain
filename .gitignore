@@ -12,3 +12,5 @@ Thumbs.db
 # Trash
 .trash/
 .gitignore
+config.bat
+node_modules
